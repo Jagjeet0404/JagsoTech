@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Masterclass | JAGSO TECH</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">JAGSO<span>TECH</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+    </nav>
+
+    <div class="lang-switch">
+        <button id="enBtn" class="active">English</button>
+        <button id="hiBtn">हिन्दी</button>
+    </div>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <span class="side-label">YOUR LEARNING PATH</span>
+        <h3>🌐 HTML Masterclass</h3>
+        <p class="muted">Learn HTML step by step with practical coding.</p>
+
+        <div class="progress-row">
+            <span>Course progress</span>
+            <strong id="progressText">0%</strong>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <span class="side-label">HTML SYLLABUS</span>
+
+        <details class="chapter" open>
+            <summary>01. Introduction</summary>
+            <button class="lesson-link active">1. What is HTML?</button>
+            <button class="lesson-link">2. History of HTML</button>
+            <button class="lesson-link">3. How Websites Work</button>
+            <button class="lesson-link">4. HTML vs CSS vs JS</button>
+        </details>
+
+        <details class="chapter">
+            <summary>02. Document Structure</summary>
+            <button class="lesson-link">1. HTML Boilerplate</button>
+            <button class="lesson-link">2. Head and Body</button>
+            <button class="lesson-link">3. Title and Meta Tags</button>
+        </details>
+
+        <details class="chapter">
+            <summary>03. Basic Tags</summary>
+            <button class="lesson-link">1. Heading Tags</button>
+            <button class="lesson-link">2. Paragraph Tag</button>
+            <button class="lesson-link">3. Text Formatting</button>
+            <button class="lesson-link">4. HTML Comments</button>
+        </details>
+
+        <details class="chapter">
+            <summary>04. Links and Images</summary>
+            <button class="lesson-link">1. Anchor Tag</button>
+            <button class="lesson-link">2. Image Tag</button>
+            <button class="lesson-link">3. Image Attributes</button>
+        </details>
+
+        <details class="chapter">
+            <summary>05. Lists and Tables</summary>
+            <button class="lesson-link">1. Ordered Lists</button>
+            <button class="lesson-link">2. Unordered Lists</button>
+            <button class="lesson-link">3. HTML Tables</button>
+        </details>
+
+        <details class="chapter">
+            <summary>06. HTML Forms</summary>
+            <button class="lesson-link">1. Introduction to Forms</button>
+            <button class="lesson-link">2. Input Elements</button>
+            <button class="lesson-link">3. Form Validation</button>
+        </details>
+
+        <details class="chapter">
+            <summary>07. Projects</summary>
+            <button class="lesson-link">1. Profile Page</button>
+            <button class="lesson-link">2. Registration Form</button>
+            <button class="lesson-link">3. Portfolio Website</button>
+        </details>
+    </aside>
+
+    <main>
+
+        <div class="breadcrumb">Courses / HTML / Chapter 01 / Lesson 01</div>
+
+        <span class="tag">CHAPTER 01 • LESSON 01</span>
+
+        <h1 id="pageTitle">
+            What is <span class="gradient">HTML?</span>
+        </h1>
+
+        <p class="subtitle" id="pageSubtitle">
+            Understand the foundation of every website with simple explanations and practical coding.
+        </p>
+
+        <section class="card">
+            <h2 id="introHeading">1. Introduction to HTML</h2>
+
+            <p id="introText">
+                HTML stands for HyperText Markup Language. It is the standard
+                markup language used to create the structure of web pages.
+                It tells the browser how content should be organized.
+            </p>
+
+            <div class="callout">
+                <strong>💡 Remember this</strong>
+                <p>
+                    HTML creates the structure, CSS designs the appearance,
+                    and JavaScript adds interactivity.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Six Important Points</h2>
+
+            <ul>
+                <li>HTML stands for HyperText Markup Language.</li>
+                <li>HTML is a markup language, not a programming language.</li>
+                <li>HTML uses tags to organize webpage content.</li>
+                <li>HTML documents usually use the .html extension.</li>
+                <li>Web browsers read HTML and display webpages.</li>
+                <li>HTML works together with CSS and JavaScript.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>3. Real-World Example</h2>
+
+            <p>Think of a website like a house. Every part has a different job.</p>
+
+            <div class="diagram">
+                <div class="diagram-box">
+                    <strong>🏠 HTML</strong>
+                    <small>House structure</small>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="diagram-box">
+                    <strong>🎨 CSS</strong>
+                    <small>Paint and decoration</small>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="diagram-box">
+                    <strong>⚡ JavaScript</strong>
+                    <small>Interactive features</small>
+                </div>
+            </div>
+
+            <p>
+                HTML creates a login form, CSS makes it beautiful,
+                and JavaScript can respond when the user clicks Login.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>4. Technical Example</h2>
+
+            <p>Look at this basic HTML code:</p>
+
+            <div class="example">
+<pre>&lt;h1&gt;Welcome to JAGSO TECH&lt;/h1&gt;
+&lt;p&gt;Learn programming step by step.&lt;/p&gt;
+&lt;button&gt;Start Learning&lt;/button&gt;</pre>
+            </div>
+
+            <ul>
+                <li><strong>h1:</strong> Main heading.</li>
+                <li><strong>p:</strong> Paragraph.</li>
+                <li><strong>button:</strong> Clickable button.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>5. How a Website Works</h2>
+
+            <div class="diagram">
+                <div class="diagram-box">
+                    <strong>HTML</strong>
+                    <small>Structure</small>
+                </div>
+
+                <div class="arrow">+</div>
+
+                <div class="diagram-box">
+                    <strong>CSS</strong>
+                    <small>Design</small>
+                </div>
+
+                <div class="arrow">+</div>
+
+                <div class="diagram-box">
+                    <strong>JavaScript</strong>
+                    <small>Behavior</small>
+                </div>
+            </div>
+
+            <p>
+                Browser processes these resources and displays the resulting
+                webpage to the visitor.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>6. Interactive Coding Playground</h2>
+
+            <p>
+                Write your own code in three separate editors.
+                Press Run Code to see the combined result below.
+            </p>
+
+            <div class="playground">
+
+                <div class="playground-header">
+                    <strong>💻 JAGSO CODE PLAYGROUND</strong>
+
+                    <div class="editor-tabs">
+                        <button class="tab active" data-tab="html">HTML</button>
+                        <button class="tab" data-tab="css">CSS</button>
+                        <button class="tab" data-tab="js">JavaScript</button>
+                    </div>
+                </div>
+
+                <textarea id="htmlCode" class="editor" spellcheck="false"><h1>Hello JAGSO TECH!</h1>
+<p>My first interactive webpage.</p>
+<button id="myButton">Click Me</button></textarea>
+
+                <textarea id="cssCode" class="editor" spellcheck="false" hidden>body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f0f4ff;
+}
+
+h1 {
+    color: #315eea;
+}
+
+button {
+    padding: 10px 18px;
+    background: #315eea;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}</textarea>
+
+                <textarea id="jsCode" class="editor" spellcheck="false" hidden>document.getElementById("myButton")
+    .addEventListener("click", function() {
+        alert("Welcome to JAGSO TECH!");
+    });</textarea>
+
+                <div class="editor-actions">
+                    <button class="action run" id="runBtn">▶ Run Code</button>
+                    <button class="action reset" id="resetBtn">↻ Reset Code</button>
+                </div>
+
+                <div class="preview-title">LIVE OUTPUT PREVIEW</div>
+
+                <iframe
+                    id="output"
+                    class="preview"
+                    title="HTML code output"
+                    sandbox="allow-scripts">
+                </iframe>
+
+            </div>
+
+            <div class="callout">
+                <strong>🎯 Coding Challenge</strong>
+                <p>
+                    Change the heading, change the button color and add
+                    your own paragraph. Then click Run Code.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>7. Video Lesson</h2>
+
+            <div class="video-placeholder">
+                <div class="play-icon">▶</div>
+
+                <strong>HTML Introduction — Video Lesson</strong>
+
+                <p class="muted">
+                    JAGSO TECH Hindi and English video lessons will be
+                    added here after they are recorded and published.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>8. Test Your Knowledge</h2>
+
+            <p>Question: What is the full form of HTML?</p>
+
+            <button class="quiz-option" data-answer="wrong">
+                A. HighText Machine Language
+            </button>
+
+            <button class="quiz-option" data-answer="correct">
+                B. HyperText Markup Language
+            </button>
+
+            <button class="quiz-option" data-answer="wrong">
+                C. Hyper Tool Markup Language
+            </button>
+
+            <p id="quizResult" class="quiz-result muted">
+                Select your answer.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>9. Your Practice Assignment</h2>
+
+            <p>Create a personal introduction webpage containing:</p>
+
+            <ul>
+                <li>Your name as a main heading.</li>
+                <li>A paragraph about yourself.</li>
+                <li>Your learning goals.</li>
+                <li>A button saying Start My Journey.</li>
+            </ul>
+
+            <div class="callout">
+                <strong>Real-world connection</strong>
+                <p>This is the beginning of your own personal portfolio page.</p>
+            </div>
+        </section>
+
+        <div class="lesson-footer">
+            <button disabled>← Previous Lesson</button>
+            <button id="completeBtn">✓ Mark Lesson Complete</button>
+        </div>
+
+        <p class="muted footer-note">
+            © 2026 JAGSO TECH • Learn. Build. Grow.
+        </p>
+
+    </main>
+</div>
+
+<script src="html-course.js"></script>
+
+</body>
+</html>

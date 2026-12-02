@@ -780,3 +780,479 @@ footer small {
         transform: none;
     }
 }
+
+
+/* =================================
+   JAGSO TECH HTML COURSE DASHBOARD
+================================= */
+
+.navbar {
+    height: 72px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #10182e;
+    border-bottom: 1px solid #263453;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: #8195ff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #aebbd6;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.lang-switch {
+    display: flex;
+    gap: 5px;
+}
+
+.lang-switch button {
+    background: #202b49;
+    color: #c5cce0;
+    border: 0;
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.lang-switch button.active {
+    background: linear-gradient(120deg, #4268ff, #9d52ff);
+    color: white;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 265px minmax(0, 1fr);
+    min-height: calc(100vh - 72px);
+}
+
+.sidebar {
+    background: #0d1529;
+    border-right: 1px solid #263453;
+    padding: 25px 17px;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+.muted {
+    color: #91a0bd;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.side-label {
+    font-size: 10px;
+    color: #8d9cff;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.progress-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+    font-size: 11px;
+    color: #aab6d0;
+}
+
+.progress-track {
+    height: 6px;
+    background: #263451;
+    border-radius: 20px;
+    margin: 10px 0 28px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #477aff, #c06bff);
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.chapter {
+    border: 1px solid #253251;
+    border-radius: 10px;
+    margin: 12px 0;
+    overflow: hidden;
+}
+
+.chapter summary {
+    padding: 14px 11px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.chapter summary:after {
+    content: "+";
+    float: right;
+    color: #91a4ff;
+}
+
+.chapter[open] summary:after {
+    content: "−";
+}
+
+.lesson-link {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 11px 13px;
+    background: transparent;
+    border: 0;
+    color: #9eabc7;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.lesson-link.active,
+.lesson-link:hover {
+    background: #1d2a4d;
+    color: white;
+    border-left: 3px solid #8094ff;
+}
+
+main {
+    max-width: 1100px;
+    width: 100%;
+    padding: 35px 5%;
+    margin: auto;
+}
+
+.breadcrumb {
+    color: #8795b2;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.tag {
+    color: #a58fff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #59c6ff, #927bff, #dc78ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    color: #9eabc7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card {
+    background: linear-gradient(145deg, #15213e, #0e172c);
+    border: 1px solid #293958;
+    border-radius: 17px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 15px 40px #0004;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p,
+.card li {
+    color: #b5c2dc;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 12px;
+}
+
+.callout {
+    margin: 20px 0;
+    padding: 17px;
+    background: #19294b;
+    border-left: 3px solid #8195ff;
+    border-radius: 9px;
+}
+
+.callout strong {
+    color: #aebdff;
+    font-size: 13px;
+}
+
+.callout p {
+    margin-top: 5px;
+}
+
+.diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.diagram-box {
+    min-width: 125px;
+    text-align: center;
+    padding: 20px 12px;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #263c72, #151e3b);
+    border: 1px solid #6b8aff;
+    box-shadow: 0 10px 25px #0005;
+    transform: perspective(500px) rotateX(4deg);
+}
+
+.diagram-box strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.diagram-box small {
+    color: #bdc9e6;
+    font-size: 10px;
+}
+
+.arrow {
+    color: #9caaff;
+    font-size: 24px;
+}
+
+.example {
+    margin-top: 17px;
+    padding: 17px;
+    background: #080e1d;
+    border: 1px solid #293958;
+    border-radius: 10px;
+}
+
+.example pre {
+    overflow-x: auto;
+    color: #8ed5ff;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.playground {
+    background: #0c1428;
+    border: 1px solid #35476c;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.playground-header {
+    padding: 17px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: #172440;
+}
+
+.playground-header strong {
+    font-size: 13px;
+}
+
+.editor-tabs {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.tab {
+    padding: 9px 13px;
+    border: 0;
+    background: #263453;
+    color: #c3cce0;
+    border-radius: 7px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #6a66e8;
+    color: white;
+}
+
+.editor {
+    width: 100%;
+    min-height: 220px;
+    resize: vertical;
+    display: block;
+    padding: 20px;
+    background: #070b16;
+    color: #91d5ff;
+    border: 0;
+    outline: none;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.8;
+    tab-size: 4;
+}
+
+.editor-actions {
+    padding: 13px;
+    display: flex;
+    gap: 10px;
+    background: #111d35;
+    flex-wrap: wrap;
+}
+
+.action {
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+}
+
+.run {
+    background: linear-gradient(110deg, #416bff, #9852ff);
+}
+
+.reset {
+    background: #293958;
+}
+
+.preview-title {
+    padding: 13px 17px;
+    color: #b7c5e0;
+    font-size: 12px;
+    background: #182642;
+}
+
+.preview {
+    width: 100%;
+    height: 260px;
+    display: block;
+    background: white;
+    border: 0;
+}
+
+.video-placeholder {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px dashed #586c9b;
+    border-radius: 12px;
+    background: #101a32;
+    padding: 25px;
+}
+
+.play-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #705fff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.quiz-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 9px 0;
+    padding: 13px;
+    color: #c7d1e7;
+    background: #172440;
+    border: 1px solid #35476b;
+    border-radius: 9px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.quiz-option.selected {
+    border-color: #9a82ff;
+    background: #292751;
+}
+
+.quiz-result {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.lesson-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.lesson-footer button {
+    padding: 13px 18px;
+    border-radius: 9px;
+    border: 1px solid #647bce;
+    color: white;
+    background: #1a2b50;
+    cursor: pointer;
+}
+
+.lesson-footer button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.footer-note {
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 800px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: 0;
+        border-bottom: 1px solid #263453;
+    }
+
+    main {
+        padding: 28px 17px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
